@@ -9,8 +9,8 @@ const app = express();
 // Permitimos recibir datos en formato JSON
 app.use(express.json());
 
-// Puerto donde correrá el servidor
-const PORT = 3000;
+// Puerto donde correrá el servidor (Render o local)
+const PORT = process.env.PORT || 3000;
 
 // Arreglo de libros almacenados en memoria
 const libros = [
@@ -50,7 +50,7 @@ app.get('/libros/:id', (req, res) => {
   res.json(libro);
 });
 
-// Iniciamos el servidor en el puerto 3000
+// Iniciamos el servidor en el puerto de Render o 3000 en local
 app.listen(PORT, () => {
   console.log(`Servidor corriendo en http://localhost:${PORT}`);
 });
