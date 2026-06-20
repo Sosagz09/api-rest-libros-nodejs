@@ -1,4 +1,4 @@
-# 📚 API REST - Libros
+# API REST - Libros
 
 A simple REST API built with **Node.js** and **Express** to manage a book collection stored in memory.
 
@@ -6,13 +6,13 @@ Built as a learning project for the Web Programming course at **Universidad Gera
 
 ---
 
-## 🚀 Live Demo
+## Live Demo
 
 Base URL: `https://api-rest-libros-nodejs.onrender.com`
 
 ---
 
-## 📌 Endpoints
+## Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -22,7 +22,7 @@ Base URL: `https://api-rest-libros-nodejs.onrender.com`
 
 ---
 
-## 📦 Tech Stack
+## Tech Stack
 
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=white)
 ![Express](https://img.shields.io/badge/-Express-000000?style=flat&logo=express&logoColor=white)
@@ -30,7 +30,7 @@ Base URL: `https://api-rest-libros-nodejs.onrender.com`
 
 ---
 
-## ⚙️ Run locally
+## Run locally
 
 ```bash
 git clone https://github.com/Sosagz09/api-rest-libros-nodejs.git
@@ -43,7 +43,7 @@ Server will run at `http://localhost:3000`
 
 ---
 
-## 📋 Example Response
+## Example Response
 
 ```json
 [
